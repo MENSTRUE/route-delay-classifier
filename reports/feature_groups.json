@@ -1,0 +1,114 @@
+{
+  "groups": {
+    "TIME": [
+      "hour",
+      "tod_sin",
+      "tod_cos",
+      "dow",
+      "is_weekend"
+    ],
+    "LINK": [
+      "link_ref_s",
+      "segment_id",
+      "direction_id",
+      "start_point_id",
+      "end_point_id"
+    ],
+    "LAG": [
+      "lag1_score",
+      "lag2_score",
+      "lag1_gap_s",
+      "lag1_contiguous",
+      "trip_pos"
+    ],
+    "RECENT": [
+      "recent15m_mean_score",
+      "recent15m_count",
+      "recent60m_mean_score",
+      "recent60m_count"
+    ]
+  },
+  "static_cols": [
+    "hour",
+    "tod_sin",
+    "tod_cos",
+    "dow",
+    "is_weekend",
+    "link_ref_s",
+    "segment_id",
+    "direction_id",
+    "start_point_id",
+    "end_point_id"
+  ],
+  "nowcast_cols": [
+    "hour",
+    "tod_sin",
+    "tod_cos",
+    "dow",
+    "is_weekend",
+    "link_ref_s",
+    "segment_id",
+    "direction_id",
+    "start_point_id",
+    "end_point_id",
+    "lag1_score",
+    "lag2_score",
+    "lag1_gap_s",
+    "lag1_contiguous",
+    "trip_pos",
+    "recent15m_mean_score",
+    "recent15m_count",
+    "recent60m_mean_score",
+    "recent60m_count"
+  ],
+  "categorical": [
+    "segment_id",
+    "direction_id",
+    "start_point_id",
+    "end_point_id"
+  ],
+  "coverage": {
+    "non_null_%": {
+      "hour": 100.0,
+      "tod_sin": 100.0,
+      "tod_cos": 100.0,
+      "dow": 100.0,
+      "is_weekend": 100.0,
+      "link_ref_s": 100.0,
+      "segment_id": 100.0,
+      "direction_id": 100.0,
+      "start_point_id": 100.0,
+      "end_point_id": 100.0,
+      "lag1_score": 97.4,
+      "lag2_score": 94.8,
+      "lag1_gap_s": 97.4,
+      "lag1_contiguous": 97.4,
+      "trip_pos": 100.0,
+      "recent15m_mean_score": 49.2,
+      "recent15m_count": 100.0,
+      "recent60m_mean_score": 84.6,
+      "recent60m_count": 100.0
+    },
+    "mean": {
+      "hour": 13.585,
+      "tod_sin": -0.218,
+      "tod_cos": -0.405,
+      "dow": 2.866,
+      "is_weekend": 0.254,
+      "link_ref_s": 90.725,
+      "segment_id": 19.539,
+      "direction_id": 0.499,
+      "start_point_id": 74.935,
+      "end_point_id": 74.595,
+      "lag1_score": 0.192,
+      "lag2_score": 0.196,
+      "lag1_gap_s": 40.642,
+      "lag1_contiguous": 0.992,
+      "trip_pos": 19.158,
+      "recent15m_mean_score": 0.204,
+      "recent15m_count": 0.586,
+      "recent60m_mean_score": 0.19,
+      "recent60m_count": 2.735
+    }
+  }
+}

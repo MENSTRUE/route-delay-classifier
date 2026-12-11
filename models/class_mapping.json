@@ -1,0 +1,51 @@
+{
+  "class_index_to_name": {
+    "0": "normal_run",
+    "1": "slow_run",
+    "2": "very_slow_run"
+  },
+  "edges": [
+    0.25,
+    0.75
+  ],
+  "rule": "score = run_time/ref_link - 1; ref_link = median run_time TRAIN per link (n>=30); kelas: score<=0.25 | 0.25<score<=0.75 | >0.75",
+  "static_cols": [
+    "hour",
+    "tod_sin",
+    "tod_cos",
+    "dow",
+    "is_weekend",
+    "link_ref_s",
+    "segment_id",
+    "direction_id",
+    "start_point_id",
+    "end_point_id"
+  ],
+  "nowcast_cols": [
+    "hour",
+    "tod_sin",
+    "tod_cos",
+    "dow",
+    "is_weekend",
+    "link_ref_s",
+    "segment_id",
+    "direction_id",
+    "start_point_id",
+    "end_point_id",
+    "lag1_score",
+    "lag2_score",
+    "lag1_gap_s",
+    "lag1_contiguous",
+    "trip_pos",
+    "recent15m_mean_score",
+    "recent15m_count",
+    "recent60m_mean_score",
+    "recent60m_count"
+  ],
+  "categorical": [
+    "segment_id",
+    "direction_id",
+    "start_point_id",
+    "end_point_id"
+  ]
+}

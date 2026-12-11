@@ -1,0 +1,29 @@
+{
+  "static": {
+    "model_file": "route_delay_static_champion.joblib",
+    "n_rows": 5000,
+    "max_abs_proba_diff": 0.0,
+    "argmax_identical": true,
+    "proba_rows_sum_to_1": true,
+    "estimator_classes": [
+      0,
+      1,
+      2
+    ],
+    "recipe_from_raw_matches_pipeline_features": true,
+    "recipe_predictions_identical": true
+  },
+  "nowcast": {
+    "model_file": "route_delay_nowcast_champion.joblib",
+    "n_rows": 5000,
+    "max_abs_proba_diff": 0.0,
+    "argmax_identical": true,
+    "proba_rows_sum_to_1": true,
+    "estimator_classes": [
+      0,
+      1,
+      2
+    ],
+    "recipe_note": "Nowcast membutuhkan buffer kejadian terkini per ruas + riwayat trip (lag). Recipe ada di notebook (sel 9); belum divalidasi sebagai servis terpisah."
+  }
+}

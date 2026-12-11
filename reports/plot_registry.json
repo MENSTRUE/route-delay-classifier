@@ -1,0 +1,50 @@
+[
+  {
+    "file": "assets/plots/01_problem_label_unit.png",
+    "caption": "Bukti bahwa referensi harus per link, bukan per segmen"
+  },
+  {
+    "file": "assets/plots/02_label_overview.png",
+    "caption": "Distribusi label v2"
+  },
+  {
+    "file": "assets/plots/03_search_validation_curves.png",
+    "caption": "Kurva log-loss validation seluruh konfigurasi"
+  },
+  {
+    "file": "assets/plots/04_ablation.png",
+    "caption": "Ablasi grup fitur"
+  },
+  {
+    "file": "assets/plots/05_validation_comparison.png",
+    "caption": "Perbandingan eksperimen validation"
+  },
+  {
+    "file": "assets/plots/06_test_confusion_matrices.png",
+    "caption": "Confusion matrix test (row-normalized)"
+  },
+  {
+    "file": "assets/plots/07_test_per_class.png",
+    "caption": "Metrik per kelas pada test"
+  },
+  {
+    "file": "assets/plots/08_static_vs_nowcast_ci.png",
+    "caption": "Perbandingan task dengan CI"
+  },
+  {
+    "file": "assets/plots/09_error_calibration_importance.png",
+    "caption": "Error per jam, kalibrasi, importance grup"
+  },
+  {
+    "file": "assets/plots/10_permutation_importance_features.png",
+    "caption": "Permutation importance per fitur"
+  },
+  {
+    "file": "assets/plots/11_real_prediction_examples.png",
+    "caption": "Contoh prediksi nyata"
+  },
+  {
+    "file": "assets/plots/12_pipeline_diagram.png",
+    "caption": "Diagram pipeline v2"
+  }
+]

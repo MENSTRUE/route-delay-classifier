@@ -1,0 +1,5 @@
+role,files,size_mb
+england_static_gtfs,90,47715.75
+gtfs_static_candidate,6,52.21
+rt_parquet,3,360.7
+tabular_other,2,18150.15

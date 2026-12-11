@@ -1,0 +1,15 @@
+top,files,size_mb,extensions
+gps_data.csv__unzipped,1,17982.48,.csv
+itm_all_gtfs_20250901__unzipped,10,7794.72,.txt
+itm_all_gtfs_20250905__unzipped,10,7746.6,.txt
+itm_all_gtfs_20250902__unzipped,10,7574.27,.txt
+itm_all_gtfs_20250903__unzipped,10,7536.59,.txt
+itm_all_gtfs_20250904__unzipped,10,7520.39,.txt
+england_20250904.gtfs__unzipped,8,2000.13,.txt
+england_20250903.gtfs__unzipped,8,1967.87,.txt
+england_20250902.gtfs__unzipped,8,1906.58,.txt
+england_20250901.gtfs__unzipped,8,1869.5,.txt
+england_20250905.gtfs__unzipped,8,1799.11,.txt
+(root),3,360.7,.parquet
+segment_level_data__unzipped,1,167.68,.csv
+gtfs_data__unzipped,6,52.21,.txt

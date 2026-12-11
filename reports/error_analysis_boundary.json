@@ -1,0 +1,12 @@
+{
+  "static": {
+    "err_within_0p10_of_edge": 0.4870779720664247,
+    "err_farther": 0.34561050638902036,
+    "share_within": 0.17706852569470138
+  },
+  "nowcast": {
+    "err_within_0p10_of_edge": 0.48355878148025955,
+    "err_farther": 0.3202673923331756,
+    "share_within": 0.17706852569470138
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "rows_read": 785976,
+  "start_time_parse_fail": 0,
+  "run_time_null": 0,
+  "run_time_le0": 925,
+  "run_time_gt_max": 105,
+  "time_range": [
+    "2024-07-29 05:59:12",
+    "2024-09-21 22:31:01"
+  ],
+  "n_days": 55,
+  "n_segments": 56,
+  "n_start_points": 200,
+  "n_end_points": 201,
+  "n_trip_ids": 19769,
+  "n_devices": 148,
+  "directions": [
+    1,
+    2
+  ],
+  "rows_per_day": {
+    "min": 111,
+    "median": 14902.0,
+    "max": 18442
+  }
+}

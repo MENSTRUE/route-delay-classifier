@@ -1,0 +1,8 @@
+{
+  "lag1_available": 0.9738476817323233,
+  "recent15_available": 0.45555274278036334,
+  "nowcast_acc_with_lag": 0.6519596080783844,
+  "nowcast_acc_without_lag": 0.6083395383469844,
+  "nowcast_acc_with_recent": 0.6491194323330769,
+  "nowcast_acc_without_recent": 0.6522407811438178
+}

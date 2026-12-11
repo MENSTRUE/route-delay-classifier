@@ -1,0 +1,299 @@
+{
+  "project": "RouteDelay-Classifier-v2",
+  "day": 55,
+  "created_utc": "2026-12-10T03:04:36",
+  "n_files": 58,
+  "total_bytes": 6222490,
+  "files": [
+    {
+      "path": "assets/diagrams/pipeline_diagram.png",
+      "size_bytes": 39491,
+      "sha256": "32d7ae19c0a3f5735d351774a90445c54a83baaba1190f17561eb7c05a2191d8"
+    },
+    {
+      "path": "assets/examples/test_prediction_examples.csv",
+      "size_bytes": 7906,
+      "sha256": "23766a7381e89e253636e949f79fa9e83135f84f11baee0504faabfacd0ecbdc"
+    },
+    {
+      "path": "assets/plots/01_problem_label_unit.png",
+      "size_bytes": 67066,
+      "sha256": "4ddca966f87128d27c8cbfe63090a468741cf6b8715f94b786c33017546a6acc"
+    },
+    {
+      "path": "assets/plots/02_label_overview.png",
+      "size_bytes": 69749,
+      "sha256": "e80b19a67ed40b28f248e944023e64f3352e73029263ef978572199d144463f4"
+    },
+    {
+      "path": "assets/plots/03_search_validation_curves.png",
+      "size_bytes": 83366,
+      "sha256": "2ca433ad68741f05bd589dedce6bd9d18f1b464e019d38fd694a12befb5326bb"
+    },
+    {
+      "path": "assets/plots/04_ablation.png",
+      "size_bytes": 51489,
+      "sha256": "b2c810715867361c20111d0f57e1898d0e874f721fb1ddff18b6fe8135395167"
+    },
+    {
+      "path": "assets/plots/05_validation_comparison.png",
+      "size_bytes": 67678,
+      "sha256": "2f6eeaff433a5a2ec7f43f4f8a03987fa6a9681ce9241d74003131176f6286b7"
+    },
+    {
+      "path": "assets/plots/06_test_confusion_matrices.png",
+      "size_bytes": 84709,
+      "sha256": "c0ca4e3840c56ace468cd6acde1ca596c2279777d92c2983eac31d05a2732d9a"
+    },
+    {
+      "path": "assets/plots/07_test_per_class.png",
+      "size_bytes": 24551,
+      "sha256": "5762d4d7bfead8a5241625a1a60e6d7ac435b6eb7d7f73b49bfc31245c8e38cf"
+    },
+    {
+      "path": "assets/plots/08_static_vs_nowcast_ci.png",
+      "size_bytes": 24938,
+      "sha256": "8cd38eda4a385a16a6e98ab5a875a257cc0719c2d1d4c089993322f533ee4584"
+    },
+    {
+      "path": "assets/plots/09_error_calibration_importance.png",
+      "size_bytes": 99253,
+      "sha256": "b6a555b4157f663c16591c5b93eac2b2b09c55659f70ff4e80da5a1dad14094c"
+    },
+    {
+      "path": "assets/plots/10_permutation_importance_features.png",
+      "size_bytes": 62000,
+      "sha256": "06217ee11869ff7d6facd011ed3dc237c633bdb05b367e7c651865eeb3cd791f"
+    },
+    {
+      "path": "assets/plots/11_real_prediction_examples.png",
+      "size_bytes": 79917,
+      "sha256": "e23a31d51d09014af686a49c2887e4cef02d3410febfa75447318c19ee0b2878"
+    },
+    {
+      "path": "assets/plots/12_pipeline_diagram.png",
+      "size_bytes": 39491,
+      "sha256": "32d7ae19c0a3f5735d351774a90445c54a83baaba1190f17561eb7c05a2191d8"
+    },
+    {
+      "path": "assets/screenshots/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "models/class_mapping.json",
+      "size_bytes": 964,
+      "sha256": "d67d4af764db35d5ca6549cdaafcb1c904968131e199d9378963d4c3fada8122"
+    },
+    {
+      "path": "models/feature_spec.json",
+      "size_bytes": 35701,
+      "sha256": "d2b0c9b1ffe32a9841b29748c011d6a0637ceda0baefc6b2967daa1bf1bd4a51"
+    },
+    {
+      "path": "models/model_metadata.json",
+      "size_bytes": 6167,
+      "sha256": "a7b5303cf04447e25a4b798a7426810a2fbdba872a69c27442541ede3830c371"
+    },
+    {
+      "path": "models/route_delay_nowcast_champion.joblib",
+      "size_bytes": 2812096,
+      "sha256": "4b352a1010637ab39a90cb767e6d07acee897f74a1857e0cce67ee3a99092653"
+    },
+    {
+      "path": "models/route_delay_static_champion.joblib",
+      "size_bytes": 1646525,
+      "sha256": "9812a495365d16ee11cb11f137bcdc9e59a70a9b248433c7840255d95c744982"
+    },
+    {
+      "path": "notebooks/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "notebooks/__notebook__.ipynb",
+      "size_bytes": 827424,
+      "sha256": "aedec9b4e35eeef3be037a6f894961db35a8f4f6583541bf428ae3a322e8cc65"
+    },
+    {
+      "path": "reports/RUN_SUMMARY.md",
+      "size_bytes": 1778,
+      "sha256": "c02d35f42bb5f72c2186e0523c6d75756b957ecc7dbf1ffb2483a7cdb243dceb"
+    },
+    {
+      "path": "reports/ablation_validation.csv",
+      "size_bytes": 698,
+      "sha256": "3bca0d15148c2e82814a9ff9a91ab408948b7b9e22b7e5d56e8ab2c632b2805c"
+    },
+    {
+      "path": "reports/calibration_bins_nowcast.csv",
+      "size_bytes": 386,
+      "sha256": "b4106b2e7de5b29af23f44cfdc831fa1c055050c9984447568a64973c992bfe7"
+    },
+    {
+      "path": "reports/calibration_bins_static.csv",
+      "size_bytes": 384,
+      "sha256": "ef86c30dba0ae08e36c6871577febdd4fc9a508375b4a689ebfda6ab238dcde5"
+    },
+    {
+      "path": "reports/calibration_summary.json",
+      "size_bytes": 154,
+      "sha256": "6b2b73c6be0f54a082eeea37b50f90ccec073ac92d84fc96e8f13790713a2274"
+    },
+    {
+      "path": "reports/champion_selection.json",
+      "size_bytes": 491,
+      "sha256": "d0a8cf15101d0c2d7a9b174e5f516e5a246e76666ca21e2782f274a065d2283d"
+    },
+    {
+      "path": "reports/class_distribution_by_split.csv",
+      "size_bytes": 108,
+      "sha256": "620fa4f922badbe0e5192ff9edd6dc41152a6780ca839289c9c8d7fa4ca51fb0"
+    },
+    {
+      "path": "reports/cleaning_summary.json",
+      "size_bytes": 112,
+      "sha256": "1c4237e91c12b9d20b084ce633572ddbbbe44ac44be8c5ad6859907e6b02333f"
+    },
+    {
+      "path": "reports/confusion_matrix_test_nowcast.csv",
+      "size_bytes": 121,
+      "sha256": "f0630c745d331bccabd79b79f611bb12f5b37fd8a46c09b859a10e99e3ca7631"
+    },
+    {
+      "path": "reports/confusion_matrix_test_static.csv",
+      "size_bytes": 122,
+      "sha256": "9952c62eddd3a699a96f70ad1a0589c82d8e740577e895bba64f3cb95422decc"
+    },
+    {
+      "path": "reports/data_quality_audit.json",
+      "size_bytes": 446,
+      "sha256": "2577e5c5f360dcb9796329f9dcc5aaf694ae27904fc80b0e44eb9af7d6d4cf3c"
+    },
+    {
+      "path": "reports/dataset_inventory_by_folder.csv",
+      "size_bytes": 641,
+      "sha256": "7c976b032556d4341f91b482841e7830c7a6b082921803ee963664396b3696f1"
+    },
+    {
+      "path": "reports/dataset_inventory_by_role.csv",
+      "size_bytes": 125,
+      "sha256": "7858189504de24612551a3afe0d46b9bb0e28113542e3686d4fef129f988710a"
+    },
+    {
+      "path": "reports/error_analysis_boundary.json",
+      "size_bytes": 303,
+      "sha256": "c7b7dd0877eac66a089be701e90cc2b7fc46365ac45882175c1b59f1ce15529e"
+    },
+    {
+      "path": "reports/error_analysis_by_day.csv",
+      "size_bytes": 468,
+      "sha256": "e3501ac52831c484bb1cd53c8dcdfa21fe05b344c2db63ba7298705d9b1b7830"
+    },
+    {
+      "path": "reports/error_analysis_by_hour.csv",
+      "size_bytes": 1221,
+      "sha256": "b1b59c9ffbd368e8e1e5513b75d9f82c32ce84760baaf8e26c242be238683869"
+    },
+    {
+      "path": "reports/error_analysis_by_link.csv",
+      "size_bytes": 64459,
+      "sha256": "7fe8f44e625ff43158ffb737c1c2ad21744eb0f903d245d5d2f9ec0728cd1e18"
+    },
+    {
+      "path": "reports/export_validation.json",
+      "size_bytes": 768,
+      "sha256": "b4a5d01713047e15fb522040c6903f463ba92b4aadf3c067f42e89d30566f618"
+    },
+    {
+      "path": "reports/feature_groups.json",
+      "size_bytes": 2324,
+      "sha256": "44ea5099224460ba242e0c25b2fea065d87466b17a9a820a1b4dae8a8f0ff626"
+    },
+    {
+      "path": "reports/final_heldout_metrics.json",
+      "size_bytes": 3412,
+      "sha256": "00936bdf0eb6aadd661f679671398c1b558567746369aefb72313ee0c8abbd92"
+    },
+    {
+      "path": "reports/label_definition.json",
+      "size_bytes": 294,
+      "sha256": "3b78286a1eeccdaeb4e4187f44bb4ffa2efd9c066a1c8346a15cc4ce1f0fad03"
+    },
+    {
+      "path": "reports/label_edge_sensitivity.csv",
+      "size_bytes": 162,
+      "sha256": "261761baf1fb0feca55c855fda80162ebb62cf43515861bdecd564332424d217"
+    },
+    {
+      "path": "reports/leakage_audit.json",
+      "size_bytes": 590,
+      "sha256": "2f2b74fd045c1c25d19077dc6e7d2e83c5ab6cd2db0456096a0e3c2ee37814a5"
+    },
+    {
+      "path": "reports/nowcast_feature_availability.json",
+      "size_bytes": 283,
+      "sha256": "a34d23ca7af33c12def4845ebea7d59553cfac0ac3421bf11c2ab67e6019fd3a"
+    },
+    {
+      "path": "reports/per_class_metrics_test_nowcast.csv",
+      "size_bytes": 258,
+      "sha256": "5532101d7db6a3d0ce3e0fb2e4bd6bd3b5d56540ead984c052fee3628bbb5aa4"
+    },
+    {
+      "path": "reports/per_class_metrics_test_static.csv",
+      "size_bytes": 258,
+      "sha256": "ed51630854211164bf4d05b7210cc24f85f68c88436a71169d5bea321e9ce4c9"
+    },
+    {
+      "path": "reports/permutation_importance_nowcast.csv",
+      "size_bytes": 1259,
+      "sha256": "7d74ccc0885413d73c36ff280cb51f0c0fbc559da91f2650dc92ddb900cdc812"
+    },
+    {
+      "path": "reports/permutation_importance_static.csv",
+      "size_bytes": 616,
+      "sha256": "eaf199049134d06a75d663a981e84b4b6113dd2a5e2597ad5e685dabafeb4e0d"
+    },
+    {
+      "path": "reports/plot_registry.json",
+      "size_bytes": 1372,
+      "sha256": "05ec528421d1fe8b05fdd1dc1f2c844951a022e027236b8179fe3beb3e314faf"
+    },
+    {
+      "path": "reports/problem_analysis_label_unit.json",
+      "size_bytes": 566,
+      "sha256": "25d712ccfadef837774d444d26bb8e40b370214978416d7da90d5ac056996ca8"
+    },
+    {
+      "path": "reports/schema_audit.json",
+      "size_bytes": 3105,
+      "sha256": "4691585fa57d3f9c9e9190d23f803b898d1a05213003c99305bf0605f065a2dc"
+    },
+    {
+      "path": "reports/search_nowcast.csv",
+      "size_bytes": 725,
+      "sha256": "216947b6546432ebdfbbc5b86bb9b7c3a524046ba5b95a1d66b2d4929a8729f1"
+    },
+    {
+      "path": "reports/search_static.csv",
+      "size_bytes": 719,
+      "sha256": "ab597a082c162bfe7098799629eed6d2738100d59940693730fc82ecf7764032"
+    },
+    {
+      "path": "reports/segment_hierarchy_summary.csv",
+      "size_bytes": 2138,
+      "sha256": "ce78b6d0441b0758637f45c1e9baf0df84660718b74e3427cbeb5600b28eef4d"
+    },
+    {
+      "path": "reports/split_summary.csv",
+      "size_bytes": 101,
+      "sha256": "8e1d892876af087660e4d89c411c00d4eb5681a11f10ad2253954a039ea89bbe"
+    },
+    {
+      "path": "reports/validation_selection.csv",
+      "size_bytes": 1042,
+      "sha256": "dbd12010b131b5ed91fd4ead42672bae69429ea27a3efa5b2261b242574e363a"
+    }
+  ]
+}

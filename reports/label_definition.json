@@ -1,0 +1,13 @@
+{
+  "label_definition": "score = run_time/ref_link - 1; ref_link = median run_time TRAIN per link (n>=30); kelas: score<=0.25 | 0.25<score<=0.75 | >0.75",
+  "ref_links": 1033,
+  "dropped_no_ref": {
+    "train": 18148,
+    "val": 4525,
+    "test": 4081
+  },
+  "edges": [
+    0.25,
+    0.75
+  ]
+}

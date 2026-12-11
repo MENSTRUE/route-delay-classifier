@@ -1,0 +1,23 @@
+{
+  "rule": "max validation macro-F1 among trained models per task; class weights & iterations tuned on validation; test untouched",
+  "champions": {
+    "static": "S4_hgb_static",
+    "nowcast": "N2_hgb_nowcast"
+  },
+  "cfg_static": {
+    "lr": 0.04,
+    "leaves": 127,
+    "min_leaf": 100,
+    "l2": 0.5,
+    "balanced": false
+  },
+  "it_static": 70,
+  "cfg_nowcast": {
+    "lr": 0.04,
+    "leaves": 127,
+    "min_leaf": 100,
+    "l2": 0.5,
+    "balanced": false
+  },
+  "it_nowcast": 119
+}

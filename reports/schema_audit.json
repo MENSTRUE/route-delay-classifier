@@ -1,0 +1,98 @@
+{
+  "rt_parquet": {
+    "COMPACTED_nyct_mta_bus_gtfsrt_2026-11-02_18_03_27.parquet": {
+      "rows": 2323876,
+      "row_groups": 1,
+      "size_mb": 96.88,
+      "columns": {
+        "id": "string",
+        "vehicle.trip.trip_id": "string",
+        "vehicle.trip.start_date": "string",
+        "vehicle.trip.route_id": "string",
+        "vehicle.trip.direction_id": "double",
+        "vehicle.position.latitude": "double",
+        "vehicle.position.longitude": "double",
+        "vehicle.position.bearing": "double",
+        "vehicle.timestamp": "timestamp[ns]",
+        "vehicle.stop_id": "string",
+        "vehicle.vehicle.id": "string",
+        "vehicle.occupancy_status": "double"
+      }
+    },
+    "COMPACTED_nyct_mta_bus_gtfsrt_2026-11-03_18_03_38.parquet": {
+      "rows": 3025397,
+      "row_groups": 1,
+      "size_mb": 132.2,
+      "columns": {
+        "id": "string",
+        "vehicle.trip.trip_id": "string",
+        "vehicle.trip.start_date": "string",
+        "vehicle.trip.route_id": "string",
+        "vehicle.trip.direction_id": "double",
+        "vehicle.position.latitude": "double",
+        "vehicle.position.longitude": "double",
+        "vehicle.position.bearing": "double",
+        "vehicle.timestamp": "timestamp[ns]",
+        "vehicle.stop_id": "string",
+        "vehicle.vehicle.id": "string",
+        "vehicle.occupancy_status": "double"
+      }
+    },
+    "COMPACTED_nyct_mta_bus_gtfsrt_2026-11-04_18_03_40.parquet": {
+      "rows": 3018011,
+      "row_groups": 1,
+      "size_mb": 131.62,
+      "columns": {
+        "id": "string",
+        "vehicle.trip.trip_id": "string",
+        "vehicle.trip.start_date": "string",
+        "vehicle.trip.route_id": "string",
+        "vehicle.trip.direction_id": "double",
+        "vehicle.position.latitude": "double",
+        "vehicle.position.longitude": "double",
+        "vehicle.position.bearing": "double",
+        "vehicle.timestamp": "timestamp[ns]",
+        "vehicle.stop_id": "string",
+        "vehicle.vehicle.id": "string",
+        "vehicle.occupancy_status": "double"
+      }
+    }
+  },
+  "other_tabular": {
+    "gps_data.csv__unzipped/gps_data.csv": {
+      "size_mb": 17982.48,
+      "columns": {
+        "id": "int64",
+        "deviceid": "int64",
+        "devicetime": "object",
+        "latitude": "float64",
+        "longitude": "float64",
+        "speed": "float64",
+        "route_direction": "object",
+        "route_id": "int64",
+        "route_guid": "object",
+        "device_guid": "object"
+      }
+    },
+    "segment_level_data__unzipped/segment_level_data.csv": {
+      "size_mb": 167.68,
+      "columns": {
+        "date": "object",
+        "deviceid": "int64",
+        "direction": "int64",
+        "segment": "int64",
+        "start_point": "int64",
+        "end_point": "int64",
+        "start_time": "object",
+        "run_time_in_seconds": "int64",
+        "dwell_time_in_seconds": "int64",
+        "arrival_time": "object",
+        "departure_time": "object",
+        "trip_id": "int64",
+        "device_guid": "object",
+        "start_guid": "object",
+        "end_guid": "object"
+      }
+    }
+  }
+}

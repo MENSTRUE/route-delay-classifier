@@ -1,0 +1,27 @@
+{
+  "r2": {
+    "segment": 0.08740304922982878,
+    "segment+direction": 0.1683186538063156,
+    "link": 0.6460971526288224
+  },
+  "label_agreement_v1_v2": 0.6824867579715956,
+  "n_segments": 56,
+  "n_links_train": 5024,
+  "crosstab": {
+    "normal_run": {
+      "normal_run": 437256,
+      "slow_run": 76136,
+      "very_slow_run": 58261
+    },
+    "slow_run": {
+      "normal_run": 47908,
+      "slow_run": 46915,
+      "very_slow_run": 38685
+    },
+    "very_slow_run": {
+      "normal_run": 10949,
+      "slow_run": 8797,
+      "very_slow_run": 33285
+    }
+  }
+}

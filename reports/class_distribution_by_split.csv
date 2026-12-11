@@ -1,0 +1,4 @@
+split,normal_run,slow_run,very_slow_run
+train,405012,91521,36593
+val,90184,23156,9020
+test,76457,18831,7418

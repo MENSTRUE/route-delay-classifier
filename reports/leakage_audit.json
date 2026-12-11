@@ -1,0 +1,21 @@
+{
+  "strategy": "temporal_by_day",
+  "n_days": 55,
+  "days_per_split": {
+    "train": 39,
+    "val": 8,
+    "test": 8
+  },
+  "trip_overlap": {
+    "train&val": 0,
+    "train&test": 0,
+    "val&test": 0
+  },
+  "temporal_order_ok": true,
+  "links_in_test_not_in_train": 366,
+  "notes": [
+    "Referensi label (median per ruas) dan encoder kategori di-fit HANYA pada train.",
+    "Fitur Nowcast hanya memakai kejadian yang SUDAH SELESAI sebelum waktu mulai baris (end <= start).",
+    "Skor tetangga/lag memakai referensi train; nilai tersebut tidak memakai label baris yang diprediksi."
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "static": {
+    "task": "3-class bus segment run-time class (static)",
+    "champion": "S4_hgb_static",
+    "estimator": "HistGradientBoostingClassifier",
+    "columns": [
+      "hour",
+      "tod_sin",
+      "tod_cos",
+      "dow",
+      "is_weekend",
+      "link_ref_s",
+      "segment_id",
+      "direction_id",
+      "start_point_id",
+      "end_point_id"
+    ],
+    "class_weights_for_decision": [
+      1.0,
+      3.2237097954706257,
+      3.965406456500189
+    ],
+    "decision_rule": "argmax(predict_proba * class_weights)",
+    "label_definition": "score = run_time/ref_link - 1; ref_link = median run_time TRAIN per link (n>=30); kelas: score<=0.25 | 0.25<score<=0.75 | >0.75",
+    "seed": 42,
+    "created_utc": "2026-12-10T03:04:36",
+    "data_source": "segment_level_data.csv (asal belum terverifikasi; BUKAN diklaim MTA)",
+    "split_strategy": "temporal_by_day",
+    "validation": {
+      "n": 122360,
+      "accuracy": 0.6212651193200392,
+      "macro_f1": 0.4781347995267255,
+      "balanced_accuracy": 0.4968185303747133,
+      "mcc": 0.1960014981517614,
+      "weighted_f1": 0.6411799923872223,
+      "recall_normal_run": 0.7036946686773707,
+      "recall_slow_run": 0.3862065987217136,
+      "recall_very_slow_run": 0.40055432372505545,
+      "log_loss": 0.6633266843243484,
+      "experiment": "S4_hgb_static",
+      "task": "static",
+      "tuned_weights": [
+        1.0,
+        3.224,
+        3.965
+      ],
+      "kind": "hgb",
+      "ncols": 10
+    },
+    "heldout_test": {
+      "n": 102706,
+      "accuracy": 0.6293400580297159,
+      "macro_f1": 0.4804942669115619,
+      "balanced_accuracy": 0.4996122299090946,
+      "mcc": 0.19895779962579038,
+      "weighted_f1": 0.6493362365083751,
+      "recall_normal_run": 0.7118380266031887,
+      "recall_slow_run": 0.3832510222505443,
+      "recall_very_slow_run": 0.4037476408735508,
+      "log_loss": 0.652027963039124,
+      "champion": "S4_hgb_static",
+      "class_weights": [
+        1.0,
+        3.2237097954706257,
+        3.965406456500189
+      ]
+    },
+    "bootstrap_ci_macro_f1": {
+      "mean": 0.4798743686114989,
+      "lo": 0.47136343082118465,
+      "hi": 0.48678983971779916
+    },
+    "export_validation": {
+      "model_file": "route_delay_static_champion.joblib",
+      "n_rows": 5000,
+      "max_abs_proba_diff": 0.0,
+      "argmax_identical": true,
+      "proba_rows_sum_to_1": true,
+      "estimator_classes": [
+        0,
+        1,
+        2
+      ],
+      "recipe_from_raw_matches_pipeline_features": true,
+      "recipe_predictions_identical": true
+    },
+    "onnx": {
+      "status": "not_attempted_in_v2",
+      "verified": false
+    },
+    "versions": {
+      "sklearn": "1.6.1",
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "joblib": "1.6.0"
+    },
+    "claim_boundary": "Research prototype. Target = waktu tempuh ruas relatif median historis train (bukan delay vs jadwal). Confidence belum tentu terkalibrasi."
+  },
+  "nowcast": {
+    "task": "3-class bus segment run-time class (nowcast)",
+    "champion": "N2_hgb_nowcast",
+    "estimator": "HistGradientBoostingClassifier",
+    "columns": [
+      "hour",
+      "tod_sin",
+      "tod_cos",
+      "dow",
+      "is_weekend",
+      "link_ref_s",
+      "segment_id",
+      "direction_id",
+      "start_point_id",
+      "end_point_id",
+      "lag1_score",
+      "lag2_score",
+      "lag1_gap_s",
+      "lag1_contiguous",
+      "trip_pos",
+      "recent15m_mean_score",
+      "recent15m_count",
+      "recent60m_mean_score",
+      "recent60m_count"
+    ],
+    "class_weights_for_decision": [
+      1.0,
+      3.2237097954706257,
+      3.2237097954706257
+    ],
+    "decision_rule": "argmax(predict_proba * class_weights)",
+    "label_definition": "score = run_time/ref_link - 1; ref_link = median run_time TRAIN per link (n>=30); kelas: score<=0.25 | 0.25<score<=0.75 | >0.75",
+    "seed": 42,
+    "created_utc": "2026-12-10T03:04:36",
+    "data_source": "segment_level_data.csv (asal belum terverifikasi; BUKAN diklaim MTA)",
+    "split_strategy": "temporal_by_day",
+    "validation": {
+      "n": 122360,
+      "accuracy": 0.6439359267734553,
+      "macro_f1": 0.517036672831038,
+      "balanced_accuracy": 0.525499911651732,
+      "mcc": 0.23689515609798817,
+      "weighted_f1": 0.6627920204621984,
+      "recall_normal_run": 0.7206156302670097,
+      "recall_slow_run": 0.43038521333563656,
+      "recall_very_slow_run": 0.42549889135254987,
+      "log_loss": 0.6326998727524011,
+      "experiment": "N2_hgb_nowcast",
+      "task": "nowcast",
+      "tuned_weights": [
+        1.0,
+        3.224,
+        3.224
+      ],
+      "kind": "hgb",
+      "ncols": 19
+    },
+    "heldout_test": {
+      "n": 102706,
+      "accuracy": 0.6508188421319105,
+      "macro_f1": 0.5139131138327054,
+      "balanced_accuracy": 0.521469119209239,
+      "mcc": 0.2322962059927015,
+      "weighted_f1": 0.6688895980291698,
+      "recall_normal_run": 0.7315222935767817,
+      "recall_slow_run": 0.41484785725665124,
+      "recall_very_slow_run": 0.4180372067942842,
+      "log_loss": 0.624488927476306,
+      "champion": "N2_hgb_nowcast",
+      "class_weights": [
+        1.0,
+        3.2237097954706257,
+        3.2237097954706257
+      ]
+    },
+    "bootstrap_ci_macro_f1": {
+      "mean": 0.5133563344541334,
+      "lo": 0.5067322625900117,
+      "hi": 0.5192889541908188
+    },
+    "export_validation": {
+      "model_file": "route_delay_nowcast_champion.joblib",
+      "n_rows": 5000,
+      "max_abs_proba_diff": 0.0,
+      "argmax_identical": true,
+      "proba_rows_sum_to_1": true,
+      "estimator_classes": [
+        0,
+        1,
+        2
+      ],
+      "recipe_note": "Nowcast membutuhkan buffer kejadian terkini per ruas + riwayat trip (lag). Recipe ada di notebook (sel 9); belum divalidasi sebagai servis terpisah."
+    },
+    "onnx": {
+      "status": "not_attempted_in_v2",
+      "verified": false
+    },
+    "versions": {
+      "sklearn": "1.6.1",
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "joblib": "1.6.0"
+    },
+    "claim_boundary": "Research prototype. Target = waktu tempuh ruas relatif median historis train (bukan delay vs jadwal). Confidence belum tentu terkalibrasi."
+  }
+}

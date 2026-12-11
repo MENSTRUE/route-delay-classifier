@@ -1,0 +1,4 @@
+split,rows,links,trips,days
+train,533126,1033,13820,39
+val,122360,1015,3161,8
+test,102706,999,2666,8
