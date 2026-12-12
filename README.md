@@ -10,54 +10,54 @@ Sistem klasifikasi keterlambatan rute logistik pra-pemberangkatan (*pre-dispatch
 ## Pratinjau Visual & Grafik (*Visual Documentation*)
 
 <!-- AUTO_ASSETS_GALLERY_START -->
-### Tangkapan Layar Aplikasi (ssets/screenshots/)
+### Tangkapan Layar Aplikasi (assets/screenshots/)
 
 ![RouteDelay Classifier Screenshot 1](assets/screenshots/Screenshot%202026-12-11%20212946.png)
-*Tangkapan layar 1 (ssets/screenshots/Screenshot 2026-12-11 212946.png).*
+*Tangkapan layar 1 (assets/screenshots/Screenshot 2026-12-11 212946.png).*
 
 ![RouteDelay Classifier Screenshot 2](assets/screenshots/Screenshot%202026-12-11%20213002.png)
-*Tangkapan layar 2 (ssets/screenshots/Screenshot 2026-12-11 213002.png).*
+*Tangkapan layar 2 (assets/screenshots/Screenshot 2026-12-11 213002.png).*
 
 ![RouteDelay Classifier Screenshot 3](assets/screenshots/Screenshot%202026-12-11%20213014.png)
-*Tangkapan layar 3 (ssets/screenshots/Screenshot 2026-12-11 213014.png).*
+*Tangkapan layar 3 (assets/screenshots/Screenshot 2026-12-11 213014.png).*
 
-### Grafik Evaluasi Eksperimen (ssets/plots/)
+### Grafik Evaluasi Eksperimen (assets/plots/)
 
 ![01_problem_label_unit](assets/plots/01_problem_label_unit.png)
-*Grafik eksperimen: ssets/plots/01_problem_label_unit.png.*
+*Grafik eksperimen: assets/plots/01_problem_label_unit.png.*
 
 ![02_label_overview](assets/plots/02_label_overview.png)
-*Grafik eksperimen: ssets/plots/02_label_overview.png.*
+*Grafik eksperimen: assets/plots/02_label_overview.png.*
 
 ![03_search_validation_curves](assets/plots/03_search_validation_curves.png)
-*Grafik eksperimen: ssets/plots/03_search_validation_curves.png.*
+*Grafik eksperimen: assets/plots/03_search_validation_curves.png.*
 
 ![04_ablation](assets/plots/04_ablation.png)
-*Grafik eksperimen: ssets/plots/04_ablation.png.*
+*Grafik eksperimen: assets/plots/04_ablation.png.*
 
 ![05_validation_comparison](assets/plots/05_validation_comparison.png)
-*Grafik eksperimen: ssets/plots/05_validation_comparison.png.*
+*Grafik eksperimen: assets/plots/05_validation_comparison.png.*
 
 ![06_test_confusion_matrices](assets/plots/06_test_confusion_matrices.png)
-*Grafik eksperimen: ssets/plots/06_test_confusion_matrices.png.*
+*Grafik eksperimen: assets/plots/06_test_confusion_matrices.png.*
 
 ![07_test_per_class](assets/plots/07_test_per_class.png)
-*Grafik eksperimen: ssets/plots/07_test_per_class.png.*
+*Grafik eksperimen: assets/plots/07_test_per_class.png.*
 
 ![08_static_vs_nowcast_ci](assets/plots/08_static_vs_nowcast_ci.png)
-*Grafik eksperimen: ssets/plots/08_static_vs_nowcast_ci.png.*
+*Grafik eksperimen: assets/plots/08_static_vs_nowcast_ci.png.*
 
 ![09_error_calibration_importance](assets/plots/09_error_calibration_importance.png)
-*Grafik eksperimen: ssets/plots/09_error_calibration_importance.png.*
+*Grafik eksperimen: assets/plots/09_error_calibration_importance.png.*
 
 ![10_permutation_importance_features](assets/plots/10_permutation_importance_features.png)
-*Grafik eksperimen: ssets/plots/10_permutation_importance_features.png.*
+*Grafik eksperimen: assets/plots/10_permutation_importance_features.png.*
 
 ![11_real_prediction_examples](assets/plots/11_real_prediction_examples.png)
-*Grafik eksperimen: ssets/plots/11_real_prediction_examples.png.*
+*Grafik eksperimen: assets/plots/11_real_prediction_examples.png.*
 
 ![12_pipeline_diagram](assets/plots/12_pipeline_diagram.png)
-*Grafik eksperimen: ssets/plots/12_pipeline_diagram.png.*
+*Grafik eksperimen: assets/plots/12_pipeline_diagram.png.*
 
 <!-- AUTO_ASSETS_GALLERY_END -->
 
@@ -194,17 +194,17 @@ flowchart LR
 
 ## 13. Sumber Dataset & Provenance (*Dataset Sources & Provenance*)
 
-* **Status Audit:** *Belum terverifikasi secara langsung pada sesi ini.*
-* **Yang Diperlukan untuk Melengkapi:** Nama resmi dataset, URL sumber/Kaggle, versi, cakupan tanggal, serta jumlah baris mentah yang tercatat pada bagian awal `notebooks/day55_route_delay_classifier.ipynb` dan `reports/split_summary.csv`.
-* **Kebijakan Penyimpanan:** Sesuai standar FIXED STANDARD, data mentah tidak disimpan di dalam folder `datasets/` pada GitHub. Detail lengkap prosedur pencatatan provenance tersedia pada [Dataset Provenance (ID)](docs/id/dataset_provenance.md) dan [Dataset Provenance (EN)](docs/en/dataset_provenance.md).
+- **Dataset Asli (Paket `9.85 GB`, `PACKAGE_CRC_PASS`):**
+  1. **MTA NYCT Bus GTFS-RT** (format `parquet`, cakupan `2?4 Nov 2026`) ? [MTA Developer Resources](https://new.mta.info/developers) | [MTA Bus Time GTFS-RT](https://bustime.mta.info/wiki/Developers/GTFSRt).
+  2. **England GTFS** (versi snapshot `20250901`) ? [UK DfT Bus Open Data Service (BODS)](https://data.bus-data.dft.gov.uk/).
+- **Kebijakan Penyimpanan:** Sesuai standar FIXED STANDARD, data mentah (`9.85 GB`) tidak disimpan di dalam folder `datasets/` pada GitHub. Rincian lengkap prosedur perolehan ulang tersedia pada [Dataset Provenance (ID)](docs/id/dataset_provenance.md) dan [Dataset Provenance (EN)](docs/en/dataset_provenance.md).
 
 ---
 
 ## 14. Lisensi Dataset & Atribusi (*Dataset Licensing & Attribution*)
 
-* **Lisensi Dataset:** *Belum terverifikasi* (perlu dikonfirmasi dari halaman sumber dataset asli sebelum redistribusi atau penggunaan komersial).
-* **Lisensi Kode Repository:** [MIT License](LICENSE).
-
+- **Lisensi Dataset:** Mengikuti ketentuan data terbuka masing-masing penyedia resmi ? **MTA Developer Terms / Open Data** ([new.mta.info/developers](https://new.mta.info/developers)) dan **UK Open Government Licence v3.0 (OGL v3.0)** pada portal BODS ([data.bus-data.dft.gov.uk](https://data.bus-data.dft.gov.uk/)).
+- **Lisensi Kode Repository:** [MIT License](LICENSE).
 ---
 
 ## 15. Discovery & Audit Dataset (*Dataset Discovery & Audit*)
